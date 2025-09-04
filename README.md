@@ -202,6 +202,20 @@ The nRF Wi-Fi module can coexist with:
 - **Target Wake Time (TWT)**: Enhanced power saving
 - **BSS Coloring**: Interference mitigation
 
+## Source Code Repositories
+
+The nRF Wi-Fi implementation is available in the following GitHub repositories:
+
+### Core Wi-Fi Driver Library
+- **Repository**: [zephyrproject-rtos/nrf_wifi](https://github.com/zephyrproject-rtos/nrf_wifi)
+- **Description**: Platform-independent nRF Wi-Fi driver library with hardware abstraction and OS interface layers
+
+### Zephyr Integration Layer  
+- **Repository**: [zephyrproject-rtos/zephyr - nrf_wifi module](https://github.com/zephyrproject-rtos/zephyr/tree/main/modules/nrf_wifi)
+- **Description**: Zephyr-specific integration layer that bridges the core library with Zephyr's networking stack
+
+These repositories contain the actual implementation discussed in this guide, providing developers with access to the source code for both the core library and Zephyr integration components.
+
 ## Conclusion
 
 The Nordic nRF Wi-Fi module represents a sophisticated, power-efficient solution for adding Wi-Fi connectivity to embedded applications. Its integration with Zephyr RTOS provides developers with a robust, standards-compliant platform for building next-generation IoT devices.
